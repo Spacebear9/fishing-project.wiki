@@ -1,2 +1,3 @@
 Welcome to the fishing-project wiki!
+This wiki serves
 [Map Design Page](https://github.com/Spacebear9/fishing-project/wiki/Map-Design)`
