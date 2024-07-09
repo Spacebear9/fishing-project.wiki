@@ -1,6 +1,0 @@
-Welcome to the fishing-project wiki!
-This wiki serves as a style and design guide document
-
-
-
-[[Map Design]]
