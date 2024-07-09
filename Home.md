@@ -11,3 +11,6 @@ everything we need to reach to have a minimum version of the game working
 ### [1 Map](https://github.com/Spacebear9/fishing-project/wiki/Map-Design)
 A barebones version of the game will need one real multiplayer map to work
 Currently all we have is a simple test map
+### [6 Weapons](https://github.com/Spacebear9/fishing-project/wiki/Weapons)
+The core gameplay revolves around having a large arsenal of weapons available to you,  
+but 6 should be a good minimum to start playtesting
