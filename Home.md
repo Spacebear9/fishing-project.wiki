@@ -14,3 +14,6 @@ Currently all we have is a simple test map
 ### [6 Weapons](https://github.com/Spacebear9/fishing-project/wiki/Weapons)
 The core gameplay revolves around having a large arsenal of weapons available to you,  
 but 6 should be a good minimum to start playtesting
+### [Design Document](https://github.com/Spacebear9/fishing-project/wiki/Design-Ideas)
+Most of the core gameplay and design ideas are not in a finalized state  
+list any core gameplay ideas here
