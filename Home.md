@@ -1,6 +1,6 @@
 Welcome to the fishing-project wiki!  
 This repo is for a (currently) un-named fishing based arena shooter  
-the gameplay focusing on fishing up items to be used as weapons
+the gameplay focusing on catching fish to be used as weapons  
 This wiki serves as a style and design reference document.  
 
 
