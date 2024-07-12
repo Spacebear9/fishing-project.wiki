@@ -22,3 +22,4 @@ but 6 should be a good minimum to start playtesting
 ### [Design Document](https://github.com/Spacebear9/fishing-project/wiki/Design-Ideas)
 Most of the core gameplay and design ideas are not in a finalized state  
 list any core gameplay ideas here
+### [Gamemodes](https://github.com/Spacebear9/fishing-project/wiki/gamemodes)
