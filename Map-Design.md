@@ -4,7 +4,7 @@ And ways that those pros/cons could be implemented.
 
 ## Open Arena
 ### pull1duel  
-* Stack timers: difficult to desync without intentionality
+* Stack timers: should be difficult to desync without intentionality
 * Stack placements should have height difference (usually) and high ground should have generally worse pickups
 * Stack timers 2: timers useful tool for map balance
 * Floors that you can shoot through are cool
