@@ -1,8 +1,9 @@
+##Quake
+Much of the design insperation comes from the Quake series, Quake 3 specifically
+
+## Tribes
 ## Ultrakill  
 ## Unreal Tournament 
-## Quake  
-## Quake Live  
-## Quake Champions  
 ## Splitgate  
 ## TF2~  
 ## Xonotic  
