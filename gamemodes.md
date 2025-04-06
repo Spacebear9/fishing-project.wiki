@@ -1,1 +1,1 @@
-game
+My current plan is to balance the game around 2v2 arenas, but also consider 1v1 gameplay. I would like to add support for custom gamemodes to be able to edit map and gameplay settings
